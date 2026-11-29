@@ -1,0 +1,19 @@
+/* Opening intro screen */
+.intro{position:fixed;inset:0;z-index:1000;background:#fff;display:grid;place-items:center;overflow:hidden;cursor:pointer;transition:transform .75s cubic-bezier(.7,0,.2,1)}
+.intro.leave{transform:translateY(-100%)}
+
+.intro-rk{position:absolute;left:-14vw;z-index:1;display:flex;align-items:center;transform:rotate(-14deg) translateX(0);animation:rkfly var(--d) var(--dl) cubic-bezier(.35,.1,.55,1) both}
+.streak{width:120px;height:3px;margin-right:-10px;border-radius:3px;background:linear-gradient(to left,rgba(200,16,46,.9),rgba(200,16,46,0))}
+@keyframes rkfly{from{transform:rotate(-14deg) translateX(0)}to{transform:rotate(-14deg) translateX(140vw)}}
+
+.intro-logo{position:relative;z-index:2;display:grid;justify-items:center;gap:20px;opacity:0;animation:logoin .9s var(--logo-delay,1.5s) cubic-bezier(.2,.7,.2,1) forwards}
+.intro-logo img{width:min(300px,64vw);height:auto}
+@keyframes logoin{from{opacity:0;transform:scale(.8)}to{opacity:1;transform:none}}
+.intro-bar{width:140px;height:3px;border-radius:3px;background:#E4EAF5;overflow:hidden}
+.intro-bar i{display:block;height:100%;background:var(--red);transform:scaleX(0);transform-origin:left;animation:barfill var(--bar-dur,1.2s) var(--bar-delay,1.9s) linear forwards}
+@keyframes barfill{to{transform:scaleX(1)}}
+
+/* reduced motion: no rockets, logo simply shown */
+.intro.reduce .intro-rk{display:none}
+.intro.reduce .intro-logo{opacity:1}
+.intro.reduce .intro-bar i{transform:scaleX(1)}

@@ -1,0 +1,260 @@
+/* Full-screen video block */
+section.reel.reel--full {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 110px 0 90px; /* top space keeps the text clear of the menu bar */
+  background: #06193d;
+}
+
+/* video + photo fallback */
+section.reel.reel--full .reel-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+section.reel.reel--full .reel-bg video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+section.reel.reel--full .reel-bg video.on {
+  opacity: 1;
+}
+
+/* scrolling product photos: shown on phones and until the video is ready */
+section.reel.reel--full .rbg-photos {
+  position: absolute;
+  inset: -10% 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  padding: 0 14px;
+  opacity: 0.55;
+}
+section.reel.reel--full .rbg-col {
+  animation: rbgUp 46s linear infinite;
+}
+section.reel.reel--full .rbg-col:nth-child(2) {
+  animation-direction: reverse;
+  animation-duration: 54s;
+}
+section.reel.reel--full .rbg-col:nth-child(3) {
+  animation-duration: 50s;
+}
+section.reel.reel--full .rbg-col img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+/* overlay: strong on the left for the text, light on the right so the video stays clear.
+   Lower the numbers to show more video, raise them for easier reading. */
+section.reel.reel--full .rbg-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(90deg, rgba(6, 25, 61, 0.9) 0%, rgba(6, 25, 61, 0.62) 34%, rgba(6, 25, 61, 0.14) 66%, rgba(6, 25, 61, 0) 100%),
+    linear-gradient(0deg, rgba(6, 25, 61, 0.5), transparent 30%);
+}
+
+section.reel.reel--full .reel-stars {
+  z-index: 1;
+}
+section.reel.reel--full .reel-in {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+}
+section.reel.reel--full .reel-text {
+  max-width: 700px;
+}
+
+/* text */
+section.reel.reel--full .kicker {
+  margin: 0 0 12px;
+}
+section.reel.reel--full h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  line-height: 1.1;
+}
+section.reel.reel--full .lead {
+  margin: 16px 0 0;
+  font-size: clamp(0.98rem, 1.3vw, 1.12rem);
+  line-height: 1.6;
+  max-width: 540px;
+}
+
+/* highlights: one clean row of three, with the old ring and line effects removed */
+section.reel.reel--full .pulse {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 30px 0 30px;
+  padding: 20px 0 0;
+  list-style: none;
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+}
+section.reel.reel--full .pulse::before,
+section.reel.reel--full .pulse::after,
+section.reel.reel--full .pulse li::before,
+section.reel.reel--full .pulse li::after,
+section.reel.reel--full .pulse .pdot::before,
+section.reel.reel--full .pulse .pdot::after {
+  display: none;
+  content: none;
+}
+section.reel.reel--full .pulse li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+section.reel.reel--full .pulse .pdot {
+  position: static;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin: 7px 0 0;
+  box-shadow: none;
+  animation: none;
+  transform: none;
+}
+section.reel.reel--full .pulse b {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+section.reel.reel--full .pulse small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  opacity: 0.8;
+}
+
+/* buttons */
+section.reel.reel--full .reel-act {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+
+/* badge top right (below the menu bar), pause button bottom right */
+section.reel.reel--full .reel-badge {
+  position: absolute;
+  z-index: 3;
+  top: 96px;
+  right: max(24px, 4vw);
+  bottom: auto;
+  left: auto;
+  width: 118px;
+  height: 118px;
+  margin: 0;
+  transform: none;
+}
+section.reel.reel--full .reel-ctl {
+  position: absolute;
+  z-index: 3;
+  right: max(24px, 4vw);
+  bottom: 32px;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #0b2a5b;
+  font-size: 13px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  transition: transform 0.2s;
+}
+section.reel.reel--full .reel-ctl:hover {
+  transform: scale(1.08);
+}
+
+/* short laptop screens: tighten spacing so everything still fits on one screen */
+@media (max-height: 720px) and (min-width: 701px) {
+  section.reel.reel--full {
+    padding: 96px 0 70px;
+  }
+  section.reel.reel--full .lead {
+    margin-top: 10px;
+  }
+  section.reel.reel--full .pulse {
+    margin: 20px 0 22px;
+    padding-top: 16px;
+  }
+  section.reel.reel--full .pulse small {
+    display: none;
+  }
+}
+
+/* phones */
+@media (max-width: 700px) {
+  section.reel.reel--full {
+    min-height: 90vh;
+    min-height: 90svh;
+    padding: 90px 0 80px;
+  }
+  section.reel.reel--full .rbg-shade {
+    background: linear-gradient(180deg, rgba(6, 25, 61, 0.8), rgba(6, 25, 61, 0.9));
+  }
+  section.reel.reel--full h2 {
+    font-size: 1.9rem;
+  }
+  section.reel.reel--full .pulse {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 20px 0 22px;
+    padding-top: 16px;
+  }
+  section.reel.reel--full .pulse small {
+    display: none;
+  }
+  section.reel.reel--full .reel-badge {
+    display: none;
+  }
+  section.reel.reel--full .reel-act {
+    flex-wrap: nowrap;
+  }
+  section.reel.reel--full .reel-act .btn {
+    padding: 12px 16px;
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  section.reel.reel--full .rbg-col {
+    animation: none;
+  }
+}
+
+@keyframes rbgUp {
+  to {
+    transform: translateY(-50%);
+  }
+}

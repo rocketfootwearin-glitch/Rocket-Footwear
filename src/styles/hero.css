@@ -1,0 +1,29 @@
+/* Rocket trail for the Home hero. Loaded after style.css. */
+.hero::before,.hero::after{display:none} /* remove this line to bring back the red slanted panel */
+
+.trail{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.t-line,.t-glow{fill:none;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.6s .3s cubic-bezier(.4,0,.2,1) forwards}
+.t-line{stroke:#E0213F;stroke-width:5}
+.t-glow{stroke:rgba(255,255,255,.28);stroke-width:1.5;transform:translateY(14px)}
+.star{fill:#fff;opacity:0;animation:twinkle 3.4s ease-in-out infinite}
+.flame{transform-origin:-30px 0;animation:flame .16s ease-in-out infinite alternate}
+.trail.still .t-line,.trail.still .t-glow{animation:none;stroke-dashoffset:0}
+.trail.still .star{animation:none;opacity:.5}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes twinkle{0%,100%{opacity:0}50%{opacity:.8}}
+@keyframes flame{from{transform:scaleX(.8)}to{transform:scaleX(1.15)}}
+
+@media(max-width:900px){
+  .topbar .tb-addr{display:none}
+  .trail{opacity:.45}
+  .t-line{stroke-width:3}
+}
+
+
+/* top bar email + contact form buttons */
+.tb-left{display:inline-flex;align-items:center;gap:22px}
+.form-act{display:flex;gap:12px;flex-wrap:wrap}
+.cbox a{overflow-wrap:anywhere}
+@media(max-width:900px){.tb-mail{display:none}}
+
+.form-note{font-size:.82rem;color:var(--muted);margin-top:-4px}
