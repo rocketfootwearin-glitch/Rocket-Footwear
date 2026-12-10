@@ -7,7 +7,8 @@ export const SITE = {
   phoneTel: "+919950525995",
   contactPerson: "Mr. Mann Dave",
   email: "rocketfootwear.in@gmail.com",
-  addressLines: ["D.S. Enterprise, Kupdra", "Banswara, Rajasthan, India"],
+  addressLines: ["D.S. Enterprise", "Opposite Police Line, RICO Road Number 3, Thakariya", "Banswara, Rajasthan, India"],
+  addressShort: "Thakariya, Banswara, Rajasthan",
   udyam: "UDYAM-RJ-03-0043627",
 };
 

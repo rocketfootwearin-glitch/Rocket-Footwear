@@ -1,5 +1,8 @@
-/* Product data from the Rocket Footwear catalogue.
-   To add a product: add a line below and put its photo in public/img/ds-XXX.jpg
+import catalogue from "./catalogue.generated.json";
+
+/* Products come from the folders in public/catalogue (read by vite-plugin-catalogue.js).
+   To add a product, run:  npm run new -- DS-022
+   then put its photos (1.jpg to 5.jpg) in that folder and edit its info.json.
    sizes:  m = men, w = women, k = kids
    series: "a" = acupressure, "e" = embossed, "" = none */
 
@@ -29,37 +32,16 @@ export const SIZE_GUIDE = [
   { label: "Kids", sizes: [1, 3, 6, 8, 10, 11, 12, 13] },
 ];
 
-const p = (code, name, colour, sizes, design, series = "") => ({
-  code,
-  name,
-  colour,
-  sizes: sizes.split(""),
-  design: design.split("|"),
-  series,
-});
-
-export const PRODUCTS = [
-  p("001", "Classic Bloom", "Royal Blue", "mwk", "Embossed floral sole|Slim flat strap"),
-  p("002", "Royal Comfort", "Royal Blue", "m", "Acupressure sole|Wide textured strap", "a"),
-  p("003", "Ocean Dot", "Royal Blue", "w", "Acupressure sole|Slim flat strap", "a"),
-  p("004", "Crimson Weave", "Red", "mwk", "Basket-weave pattern sole|Wide textured strap"),
-  p("005", "Ruby Bloom", "Red", "mwk", "Embossed floral sole|Ribbed strap"),
-  p("006", "Forest Trail", "Olive Green", "mwk", "Wave-pattern sole|Wide textured strap"),
-  p("007", "Heritage Tan", "Caramel Brown", "mwk", "Geometric-pattern sole|Ribbed strap"),
-  p("008", "Sandstone", "Tan", "k", "Embossed floral sole|Patterned strap"),
-  p("009", "Midnight Grip", "Black", "mwk", "Raised dot-pattern sole|Woven-pattern strap"),
-  p("010", "Meadow Bloom", "Moss Green", "w", "Floral and butterfly-embossed sole|Slim flat strap"),
-  p("011", "Merlot Bloom", "Wine", "k", "Embossed floral sole|Patterned strap"),
-  p("012", "Navy Weave", "Navy Blue", "mwk", "Woven-square pattern sole|Wide ribbed strap"),
-  p("013", "Olive Weave", "Olive Green", "mwk", "Basket-weave pattern sole|Wide ribbed strap"),
-  p("015", "Olive Hex", "Olive Green", "m", "Hexagon-print embossed sole|Wide herringbone strap", "e"),
-  p("016", "Maroon Hex", "Maroon", "m", "Hexagon-print embossed sole|Wide hex-tab strap", "e"),
-  p("017", "Olive Chevron", "Olive Green", "m", "Chevron-print embossed sole|Wide herringbone strap", "e"),
-  p("018", "Maroon Chevron", "Maroon", "m", "Chevron-print embossed sole|Wide hex-tab strap", "e"),
-  p("019", "Maroon Prism", "Maroon", "m", "Triangle-pattern sole with stripe print|Wide hex-tab strap", "e"),
-  p("020", "Olive Prism", "Olive Green", "m", "Triangle-pattern sole with stripe print|Wide herringbone strap", "e"),
-  p("021", "Blue Blossom", "Sky Blue", "w", "Printed floral embossed sole|Wide ribbed strap", "e"),
-];
+export const PRODUCTS = catalogue.map((c) => ({
+  code: c.code,
+  name: c.name,
+  colour: c.colour,
+  sizes: c.sizes,
+  design: [c.sole, c.strap].filter(Boolean),
+  series: c.series,
+  description: c.description || "",
+  images: c.images,
+}));
 
 export const FILTERS = [
   { id: "all", label: "All designs", test: () => true },
@@ -70,4 +52,10 @@ export const FILTERS = [
   { id: "e", label: "Embossed series", test: (x) => x.series === "e" },
 ];
 
-export const productImage = (code) => `img/ds-${code}.jpg`;
+const BY_CODE = Object.fromEntries(PRODUCTS.map((x) => [x.code, x]));
+
+/* Main (first) photo of a product */
+export const productImage = (code) => BY_CODE[code]?.images?.[0] || `img/ds-${code}.jpg`;
+
+/* All photos of a product, main photo first */
+export const productImages = (code) => (BY_CODE[code]?.images?.length ? BY_CODE[code].images : [productImage(code)]);

@@ -1,0 +1,318 @@
+[
+  {
+    "code": "001",
+    "folder": "DS-001",
+    "name": "Classic Bloom",
+    "colour": "Royal Blue",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Embossed floral sole",
+    "strap": "Slim flat strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-001/1.jpg"
+    ]
+  },
+  {
+    "code": "002",
+    "folder": "DS-002",
+    "name": "Royal Comfort",
+    "colour": "Royal Blue",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Acupressure sole",
+    "strap": "Wide textured strap",
+    "series": "a",
+    "images": [
+      "catalogue/DS-002/1.jpg"
+    ]
+  },
+  {
+    "code": "003",
+    "folder": "DS-003",
+    "name": "Ocean Dot",
+    "colour": "Royal Blue",
+    "sizes": [
+      "w"
+    ],
+    "sole": "Acupressure sole",
+    "strap": "Slim flat strap",
+    "series": "a",
+    "images": [
+      "catalogue/DS-003/1.jpg"
+    ]
+  },
+  {
+    "code": "004",
+    "folder": "DS-004",
+    "name": "Crimson Weave",
+    "colour": "Red",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Basket-weave pattern sole",
+    "strap": "Wide textured strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-004/1.jpg"
+    ]
+  },
+  {
+    "code": "005",
+    "folder": "DS-005",
+    "name": "Ruby Bloom",
+    "colour": "Red",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Embossed floral sole",
+    "strap": "Ribbed strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-005/1.jpg"
+    ]
+  },
+  {
+    "code": "006",
+    "folder": "DS-006",
+    "name": "Forest Trail",
+    "colour": "Olive Green",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Wave-pattern sole",
+    "strap": "Wide textured strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-006/1.jpg"
+    ]
+  },
+  {
+    "code": "007",
+    "folder": "DS-007",
+    "name": "Heritage Tan",
+    "colour": "Caramel Brown",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Geometric-pattern sole",
+    "strap": "Ribbed strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-007/1.jpg"
+    ]
+  },
+  {
+    "code": "008",
+    "folder": "DS-008",
+    "name": "Sandstone",
+    "colour": "Tan",
+    "sizes": [
+      "k"
+    ],
+    "sole": "Embossed floral sole",
+    "strap": "Patterned strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-008/1.jpg"
+    ]
+  },
+  {
+    "code": "009",
+    "folder": "DS-009",
+    "name": "Midnight Grip",
+    "colour": "Black",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Raised dot-pattern sole",
+    "strap": "Woven-pattern strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-009/1.jpg"
+    ]
+  },
+  {
+    "code": "010",
+    "folder": "DS-010",
+    "name": "Meadow Bloom",
+    "colour": "Moss Green",
+    "sizes": [
+      "w"
+    ],
+    "sole": "Floral and butterfly-embossed sole",
+    "strap": "Slim flat strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-010/1.jpg"
+    ]
+  },
+  {
+    "code": "011",
+    "folder": "DS-011",
+    "name": "Merlot Bloom",
+    "colour": "Wine",
+    "sizes": [
+      "k"
+    ],
+    "sole": "Embossed floral sole",
+    "strap": "Patterned strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-011/1.jpg"
+    ]
+  },
+  {
+    "code": "012",
+    "folder": "DS-012",
+    "name": "Navy Weave",
+    "colour": "Navy Blue",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Woven-square pattern sole",
+    "strap": "Wide ribbed strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-012/1.jpg"
+    ]
+  },
+  {
+    "code": "013",
+    "folder": "DS-013",
+    "name": "Olive Weave",
+    "colour": "Olive Green",
+    "sizes": [
+      "m",
+      "w",
+      "k"
+    ],
+    "sole": "Basket-weave pattern sole",
+    "strap": "Wide ribbed strap",
+    "series": "",
+    "images": [
+      "catalogue/DS-013/1.jpg"
+    ]
+  },
+  {
+    "code": "015",
+    "folder": "DS-015",
+    "name": "Olive Hex",
+    "colour": "Olive Green",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Hexagon-print embossed sole",
+    "strap": "Wide herringbone strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-015/1.jpg"
+    ]
+  },
+  {
+    "code": "016",
+    "folder": "DS-016",
+    "name": "Maroon Hex",
+    "colour": "Maroon",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Hexagon-print embossed sole",
+    "strap": "Wide hex-tab strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-016/1.jpg"
+    ]
+  },
+  {
+    "code": "017",
+    "folder": "DS-017",
+    "name": "Olive Chevron",
+    "colour": "Olive Green",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Chevron-print embossed sole",
+    "strap": "Wide herringbone strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-017/1.jpg"
+    ]
+  },
+  {
+    "code": "018",
+    "folder": "DS-018",
+    "name": "Maroon Chevron",
+    "colour": "Maroon",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Chevron-print embossed sole",
+    "strap": "Wide hex-tab strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-018/1.jpg"
+    ]
+  },
+  {
+    "code": "019",
+    "folder": "DS-019",
+    "name": "Maroon Prism",
+    "colour": "Maroon",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Triangle-pattern sole with stripe print",
+    "strap": "Wide hex-tab strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-019/1.jpg"
+    ]
+  },
+  {
+    "code": "020",
+    "folder": "DS-020",
+    "name": "Olive Prism",
+    "colour": "Olive Green",
+    "sizes": [
+      "m"
+    ],
+    "sole": "Triangle-pattern sole with stripe print",
+    "strap": "Wide herringbone strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-020/1.jpg"
+    ]
+  },
+  {
+    "code": "021",
+    "folder": "DS-021",
+    "name": "Blue Blossom",
+    "colour": "Sky Blue",
+    "sizes": [
+      "w"
+    ],
+    "sole": "Printed floral embossed sole",
+    "strap": "Wide ribbed strap",
+    "series": "e",
+    "images": [
+      "catalogue/DS-021/1.jpg"
+    ]
+  }
+]

@@ -30,7 +30,7 @@ export default function Nav() {
             </MailLink>
           </span>
           <span className="tb-addr">
-            <Icon name="pin" size={15} /> {SITE.addressLines.join(", ")}
+            <Icon name="pin" size={15} /> {SITE.addressShort}
           </span>
         </div>
       </div>

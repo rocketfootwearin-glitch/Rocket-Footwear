@@ -16,7 +16,7 @@ const DETAILS = [
   ["Brand", SITE.brand],
   ["Company", SITE.company],
   ["Products", "Slippers for ladies, gents and kids"],
-  ["Location", "Kupdra, Banswara, Rajasthan"],
+  ["Address", SITE.addressLines.join(", ")],
   ["Udyam registration", SITE.udyam],
   ["Contact person", SITE.contactPerson],
 ];
@@ -24,7 +24,7 @@ const DETAILS = [
 export default function About() {
   usePageMeta(
     "About Us | Rocket Footwear",
-    "Rocket Footwear is a new slipper brand by D.S. Enterprise, Kupdra, Banswara, Rajasthan."
+    "Rocket Footwear is a new slipper brand by D.S. Enterprise, Thakariya, Banswara, Rajasthan."
   );
 
   return (
@@ -37,7 +37,7 @@ export default function About() {
             <p className="kicker">Who we are</p>
             <h2>Honest quality, comfortable slippers.</h2>
             <p className="lead">
-              Rocket Footwear is made by D.S. Enterprise in Kupdra, Banswara, Rajasthan. We are just getting started,
+              Rocket Footwear is made by D.S. Enterprise in Thakariya, Banswara, Rajasthan. We are just getting started,
               with a focused collection and a simple promise: comfortable slippers with honest quality.
             </p>
             <p className="lead">

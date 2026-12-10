@@ -1,12 +1,17 @@
-import { Fragment, useEffect, useRef } from "react";
-import { COLOURS, SIZE_LABELS, productImage } from "../data/products.js";
+import { Fragment, useEffect, useRef, useState } from "react";
+import { COLOURS, SIZE_LABELS, productImages } from "../data/products.js";
 import { SITE, asset, waLink } from "../data/site.js";
+import "../styles/gallery.css";
 
 const lines = (arr) => arr.map((t, i) => <Fragment key={i}>{i > 0 && <br />}{t}</Fragment>);
 
 /* Popup with product details. Opens when `product` is set; calls onClose when dismissed. */
 export default function ProductDialog({ product, onClose }) {
   const ref = useRef(null);
+  const [idx, setIdx] = useState(0);
+  const photos = product ? productImages(product.code) : [];
+
+  useEffect(() => setIdx(0), [product]);
 
   useEffect(() => {
     const dlg = ref.current;
@@ -29,7 +34,26 @@ export default function ProductDialog({ product, onClose }) {
     >
       {product && (
         <div className="dm">
-          <img src={asset(productImage(product.code))} alt={product.name} />
+          <div className="gal">
+            <img className="gal-main" src={asset(photos[idx] || photos[0])} alt={`${product.name} photo ${idx + 1}`} />
+            {photos.length > 1 && (
+              <>
+                <button className="gal-nav prev" aria-label="Previous photo" onClick={() => setIdx((idx - 1 + photos.length) % photos.length)}>
+                  ‹
+                </button>
+                <button className="gal-nav next" aria-label="Next photo" onClick={() => setIdx((idx + 1) % photos.length)}>
+                  ›
+                </button>
+                <div className="gal-thumbs">
+                  {photos.map((src, i) => (
+                    <button key={src} className={i === idx ? "on" : ""} aria-label={`Photo ${i + 1}`} onClick={() => setIdx(i)}>
+                      <img src={asset(src)} alt="" />
+                    </button>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
           <div className="di">
             <button className="x" aria-label="Close" onClick={close}>
               ×
