@@ -32,7 +32,7 @@ section.reel.reel--full .reel-bg video.on {
   opacity: 1;
 }
 
-/* scrolling product photos: shown on phones and until the video is ready */
+/* scrolling product photos: shown until the video is ready */
 section.reel.reel--full .rbg-photos {
   position: absolute;
   inset: -10% 0;
@@ -220,7 +220,7 @@ section.reel.reel--full .reel-ctl:hover {
     padding: 90px 0 80px;
   }
   section.reel.reel--full .rbg-shade {
-    background: linear-gradient(180deg, rgba(6, 25, 61, 0.8), rgba(6, 25, 61, 0.9));
+    background: linear-gradient(180deg, rgba(6, 25, 61, 0.72), rgba(6, 25, 61, 0.5) 45%, rgba(6, 25, 61, 0.78));
   }
   section.reel.reel--full h2 {
     font-size: 1.9rem;

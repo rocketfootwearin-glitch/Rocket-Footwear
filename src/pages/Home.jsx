@@ -4,11 +4,16 @@ import ContactBand from "../components/ContactBand.jsx";
 import Icon from "../components/Icons.jsx";
 import ProductCard from "../components/ProductCard.jsx";
 import ProductDialog from "../components/ProductDialog.jsx";
+import RangeShowcase from "../components/RangeShowcase.jsx";
 import SectionHead from "../components/SectionHead.jsx";
 import usePageMeta from "../hooks/usePageMeta.js";
-import { COLOURS, PRODUCTS, SIZE_GUIDE, productImage } from "../data/products.js";
+import { HOME_PRODUCTS, PRODUCTS, productImage } from "../data/products.js";
 import { SITE, asset, waLink } from "../data/site.js";
 import "../styles/reel.css";
+
+/* counts shown in the text come from the catalogue folders, so they stay correct when you add or remove designs */
+const COUNT = PRODUCTS.length;
+const COLOUR_COUNT = new Set(PRODUCTS.map((p) => p.colour).filter(Boolean)).size;
 
 const TRAIL = "M-60 470 C220 530 560 430 860 260 S1180 40 1340 -40";
 
@@ -60,9 +65,9 @@ function HeroTrail() {
 }
 
 const TICKER = [
-  "20 designs ready to order",
+  `${COUNT} designs ready to order`,
   "Ladies, gents and kids",
-  "11 colours",
+  `${COLOUR_COUNT} colours`,
   "Acupressure massage soles",
   "Embossed printed series",
   "Own unit in Banswara",
@@ -78,91 +83,6 @@ function TinyRocket() {
       <path d="M-30 -10 H14 C30 -10 42 -4 50 0 C42 4 30 10 14 10 H-30z" fill="#fff" />
       <path d="M28 -7.500 C37 -5 44 -2 50 0 C44 2 37 5 28 7.500 C32 3 32 -3 28 -7.500z" fill="#0B2A5B" />
     </svg>
-  );
-}
-
-const RANGES = [
-  { f: "m", label: "Gents", sizeKey: "Men", note: "Everyday slippers for men" },
-  { f: "w", label: "Ladies", sizeKey: "Women", note: "Everyday slippers for women" },
-  { f: "k", label: "Kids", sizeKey: "Kids", note: "Everyday slippers for children" },
-];
-
-/* Range explorer: pick Gents, Ladies or Kids on the left and the panel on the right shows its sizes, colours and real designs. */
-function RangeExplorer({ onOpen }) {
-  const [active, setActive] = useState("m");
-  const r = RANGES.find((x) => x.f === active);
-
-  const inRange = (id) => PRODUCTS.filter((p) => p.sizes.includes(id));
-  const list = inRange(active);
-  const colours = [...new Set(list.map((p) => p.colour))];
-  const sizes = SIZE_GUIDE.find((g) => g.label === r.sizeKey)?.sizes || [];
-
-  // three designs in different colours to show as a fan of photos (a different start point for each range)
-  const order =
-    active === "w" ? [...list].reverse() : active === "k" ? [...list.slice(Math.floor(list.length / 2)), ...list] : list;
-  const photos = [];
-  const seen = new Set();
-  for (const p of order) {
-    if (!seen.has(p.colour)) {
-      seen.add(p.colour);
-      photos.push(p);
-    }
-    if (photos.length === 3) break;
-  }
-
-  return (
-    <div className="rx">
-      <div>
-        <div className="rx-tabs" role="tablist" aria-label="Choose a range">
-          {RANGES.map((x, i) => (
-            <button
-              key={x.f}
-              role="tab"
-              aria-selected={active === x.f}
-              className={`rx-tab${active === x.f ? " on" : ""}`}
-              onMouseEnter={() => setActive(x.f)}
-              onFocus={() => setActive(x.f)}
-              onClick={() => setActive(x.f)}
-            >
-              <span className="n">0{i + 1}</span>
-              <span className="t">{x.label}</span>
-              <span className="c">{inRange(x.f).length} designs</span>
-            </button>
-          ))}
-        </div>
-        <p className="rx-hint">Hover or tap a range to preview it</p>
-      </div>
-
-      <div className="rx-panel" key={active} role="tabpanel">
-        <div className="rx-info">
-          <h3>{r.note}</h3>
-          <p className="rx-lab">Sizes</p>
-          <div className="rx-chips">
-            {sizes.map((n) => (
-              <i key={n}>{n}</i>
-            ))}
-          </div>
-          <p className="rx-lab">{colours.length} colours</p>
-          <div className="rx-dots">
-            {colours.map((c) => (
-              <i key={c} title={c} style={{ background: COLOURS[c] }} />
-            ))}
-          </div>
-          <Link className="btn btn-red" to={`/collection?f=${active}`}>
-            Browse {r.label.toLowerCase()} collection <Icon name="arrow" size={18} />
-          </Link>
-        </div>
-
-        <div className="rx-fan">
-          {photos.map((p, i) => (
-            <button key={p.code} className="fan" style={{ "--i": i }} onClick={() => onOpen(p)} aria-label={`View DS-${p.code} ${p.name}`}>
-              <img src={asset(productImage(p.code))} alt={`DS-${p.code} ${p.name}`} loading="lazy" />
-              <span>DS-{p.code}</span>
-            </button>
-          ))}
-        </div>
-      </div>
-    </div>
   );
 }
 
@@ -203,23 +123,11 @@ const REEL = (() => {
 /* Your video lives at public/video/rocket-footwear-motion.mp4 */
 const REEL_VIDEO = "video/rocket-footwear-motion.mp4";
 
-/* Phones, data-saver mode and "reduce motion" show the photo reel instead of loading the video. */
-const useLiteMode = () => {
-  const [lite] = useState(() => {
-    if (typeof window === "undefined") return false;
-    const small = window.matchMedia("(max-width: 700px)").matches;
-    const saver = navigator.connection?.saveData === true;
-    return small || saver || reducedMotion();
-  });
-  return lite;
-};
-
-/* Full-width background: video (when allowed) over a photo reel, with a dark overlay for readable text */
+/* Full-width background: the video on every device (laptop, tablet, phone) over a photo reel that shows until the video is ready, with an overlay for readable text */
 function ReelBackdrop() {
   const vref = useRef(null);
   const [ready, setReady] = useState(false);
   const [playing, setPlaying] = useState(true);
-  const lite = useLiteMode();
 
   const toggle = () => {
     const v = vref.current;
@@ -247,24 +155,22 @@ function ReelBackdrop() {
           ))}
         </div>
 
-        {!lite && (
-          <video
-            ref={vref}
-            className={ready ? "on" : ""}
-            src={asset(REEL_VIDEO)}
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            onCanPlay={() => setReady(true)}
-            onError={() => setReady(false)}
-          />
-        )}
+        <video
+          ref={vref}
+          className={ready ? "on" : ""}
+          src={asset(REEL_VIDEO)}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          onCanPlay={() => setReady(true)}
+          onError={() => setReady(false)}
+        />
         <div className="rbg-shade" />
       </div>
 
-      {ready && !lite && (
+      {ready && (
         <button className="reel-ctl" onClick={toggle} aria-label={playing ? "Pause video" : "Play video"}>
           {playing ? "❚❚" : "▶"}
         </button>
@@ -281,28 +187,21 @@ const PULSE = [
 
 const WHY = [
   ["Comfort first", "Soft soles and flat, secure straps designed for all-day wear."],
-  ["Wide choice", "20 designs in 11 colours, from plain classics to embossed styles."],
+  ["Wide choice", `${COUNT} designs in ${COLOUR_COUNT} colours, from plain classics to embossed styles.`],
   ["Trade friendly", "Retailers and distributors are welcome. Quote the model code and we respond quickly."],
   ["Made in Rajasthan", "Manufactured at our own unit and registered under Udyam."],
 ];
 
-const FEATURED = ["004", "001", "012", "007", "009", "010", "021", "016"];
-
 export default function Home() {
   usePageMeta(
     "Rocket Footwear | Slippers for ladies, gents and kids",
-    "Rocket Footwear by D.S. Enterprise, Banswara, Rajasthan. Comfortable everyday slippers in 20 designs and 11 colours for ladies, gents and kids."
+    `Rocket Footwear by D.S. Enterprise, Banswara, Rajasthan. Comfortable everyday slippers in ${COUNT} designs and ${COLOUR_COUNT} colours for ladies, gents and kids.`
   );
   const [selected, setSelected] = useState(null);
   const [reelRef, reelSeen] = useInView(0.2);
 
-  // embossed series first, then favourites, 8 cards in total
-  const featured = [
-    ...PRODUCTS.filter((p) => p.series === "e"),
-    ...FEATURED.map((c) => PRODUCTS.find((p) => p.code === c)).filter(Boolean),
-  ]
-    .filter((p, i, arr) => arr.findIndex((q) => q.code === p.code) === i)
-    .slice(0, 8);
+  // which catalogues show here is decided by public/catalogue/home.txt
+  const featured = HOME_PRODUCTS;
 
   return (
     <>
@@ -317,7 +216,7 @@ export default function Home() {
             </h1>
             <p className="hero-sub">
               Rocket Footwear makes everyday slippers for ladies, gents and kids, with soft soles, clean designs and
-              11 colours to choose from.
+              {COLOUR_COUNT} colours to choose from.
             </p>
             <div className="hero-cta">
               <Link className="btn btn-red" to="/collection">
@@ -364,16 +263,16 @@ export default function Home() {
       <section className="sec sec-sky">
         <div className="wrap">
           <SectionHead kicker="Shop by range" title="Footwear for the whole family" />
-          <RangeExplorer onOpen={setSelected} />
+          <RangeShowcase onOpen={setSelected} />
         </div>
       </section>
 
       {/* Featured products */}
       <section className="sec sec-blush">
         <div className="wrap">
-          <SectionHead kicker="Popular designs" title="Featured slippers" text="The embossed series first, plus a favourite from the collection.">
+          <SectionHead kicker="Popular designs" title="Featured slippers" text="Some of our most popular designs.">
             <Link className="btn btn-line sm" to="/collection">
-              View all 20 designs
+              View all {PRODUCTS.length} designs
             </Link>
           </SectionHead>
           <div className="grid">

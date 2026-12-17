@@ -1,318 +1,525 @@
-[
-  {
-    "code": "001",
-    "folder": "DS-001",
-    "name": "Classic Bloom",
-    "colour": "Royal Blue",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Embossed floral sole",
-    "strap": "Slim flat strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-001/1.jpg"
-    ]
-  },
-  {
-    "code": "002",
-    "folder": "DS-002",
-    "name": "Royal Comfort",
-    "colour": "Royal Blue",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Acupressure sole",
-    "strap": "Wide textured strap",
-    "series": "a",
-    "images": [
-      "catalogue/DS-002/1.jpg"
-    ]
-  },
-  {
-    "code": "003",
-    "folder": "DS-003",
-    "name": "Ocean Dot",
-    "colour": "Royal Blue",
-    "sizes": [
-      "w"
-    ],
-    "sole": "Acupressure sole",
-    "strap": "Slim flat strap",
-    "series": "a",
-    "images": [
-      "catalogue/DS-003/1.jpg"
-    ]
-  },
-  {
-    "code": "004",
-    "folder": "DS-004",
-    "name": "Crimson Weave",
-    "colour": "Red",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Basket-weave pattern sole",
-    "strap": "Wide textured strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-004/1.jpg"
-    ]
-  },
-  {
-    "code": "005",
-    "folder": "DS-005",
-    "name": "Ruby Bloom",
-    "colour": "Red",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Embossed floral sole",
-    "strap": "Ribbed strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-005/1.jpg"
-    ]
-  },
-  {
-    "code": "006",
-    "folder": "DS-006",
-    "name": "Forest Trail",
-    "colour": "Olive Green",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Wave-pattern sole",
-    "strap": "Wide textured strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-006/1.jpg"
-    ]
-  },
-  {
-    "code": "007",
-    "folder": "DS-007",
-    "name": "Heritage Tan",
-    "colour": "Caramel Brown",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Geometric-pattern sole",
-    "strap": "Ribbed strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-007/1.jpg"
-    ]
-  },
-  {
-    "code": "008",
-    "folder": "DS-008",
-    "name": "Sandstone",
-    "colour": "Tan",
-    "sizes": [
-      "k"
-    ],
-    "sole": "Embossed floral sole",
-    "strap": "Patterned strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-008/1.jpg"
-    ]
-  },
-  {
-    "code": "009",
-    "folder": "DS-009",
-    "name": "Midnight Grip",
-    "colour": "Black",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Raised dot-pattern sole",
-    "strap": "Woven-pattern strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-009/1.jpg"
-    ]
-  },
-  {
-    "code": "010",
-    "folder": "DS-010",
-    "name": "Meadow Bloom",
-    "colour": "Moss Green",
-    "sizes": [
-      "w"
-    ],
-    "sole": "Floral and butterfly-embossed sole",
-    "strap": "Slim flat strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-010/1.jpg"
-    ]
-  },
-  {
-    "code": "011",
-    "folder": "DS-011",
-    "name": "Merlot Bloom",
-    "colour": "Wine",
-    "sizes": [
-      "k"
-    ],
-    "sole": "Embossed floral sole",
-    "strap": "Patterned strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-011/1.jpg"
-    ]
-  },
-  {
-    "code": "012",
-    "folder": "DS-012",
-    "name": "Navy Weave",
-    "colour": "Navy Blue",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Woven-square pattern sole",
-    "strap": "Wide ribbed strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-012/1.jpg"
-    ]
-  },
-  {
-    "code": "013",
-    "folder": "DS-013",
-    "name": "Olive Weave",
-    "colour": "Olive Green",
-    "sizes": [
-      "m",
-      "w",
-      "k"
-    ],
-    "sole": "Basket-weave pattern sole",
-    "strap": "Wide ribbed strap",
-    "series": "",
-    "images": [
-      "catalogue/DS-013/1.jpg"
-    ]
-  },
-  {
-    "code": "015",
-    "folder": "DS-015",
-    "name": "Olive Hex",
-    "colour": "Olive Green",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Hexagon-print embossed sole",
-    "strap": "Wide herringbone strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-015/1.jpg"
-    ]
-  },
-  {
-    "code": "016",
-    "folder": "DS-016",
-    "name": "Maroon Hex",
-    "colour": "Maroon",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Hexagon-print embossed sole",
-    "strap": "Wide hex-tab strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-016/1.jpg"
-    ]
-  },
-  {
-    "code": "017",
-    "folder": "DS-017",
-    "name": "Olive Chevron",
-    "colour": "Olive Green",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Chevron-print embossed sole",
-    "strap": "Wide herringbone strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-017/1.jpg"
-    ]
-  },
-  {
-    "code": "018",
-    "folder": "DS-018",
-    "name": "Maroon Chevron",
-    "colour": "Maroon",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Chevron-print embossed sole",
-    "strap": "Wide hex-tab strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-018/1.jpg"
-    ]
-  },
-  {
-    "code": "019",
-    "folder": "DS-019",
-    "name": "Maroon Prism",
-    "colour": "Maroon",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Triangle-pattern sole with stripe print",
-    "strap": "Wide hex-tab strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-019/1.jpg"
-    ]
-  },
-  {
-    "code": "020",
-    "folder": "DS-020",
-    "name": "Olive Prism",
-    "colour": "Olive Green",
-    "sizes": [
-      "m"
-    ],
-    "sole": "Triangle-pattern sole with stripe print",
-    "strap": "Wide herringbone strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-020/1.jpg"
-    ]
-  },
-  {
-    "code": "021",
-    "folder": "DS-021",
-    "name": "Blue Blossom",
-    "colour": "Sky Blue",
-    "sizes": [
-      "w"
-    ],
-    "sole": "Printed floral embossed sole",
-    "strap": "Wide ribbed strap",
-    "series": "e",
-    "images": [
-      "catalogue/DS-021/1.jpg"
-    ]
-  }
-]
+{
+  "products": [
+    {
+      "code": "005",
+      "folder": "DS-005",
+      "name": "Coral Bloom",
+      "colour": "Coral Red / Terracotta",
+      "sizes": [
+        "w"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Deeply embossed floral sole, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop featuring a richly embossed floral footbed for gentle underfoot grip and a sturdy, textured V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-005/1.png",
+        "catalogue/DS-005/2.jpg",
+        "catalogue/DS-005/3.png",
+        "catalogue/DS-005/4.png"
+      ]
+    },
+    {
+      "code": "006",
+      "folder": "DS-006",
+      "name": "Forest Ridge",
+      "colour": "Olive Green / Moss Green",
+      "sizes": [
+        "w"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric wave sole, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop featuring a deeply embossed, textured geometric footbed for enhanced grip and comfort, paired with a durable woven-texture V-strap for a secure fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-006/1.png",
+        "catalogue/DS-006/2.png"
+      ]
+    },
+    {
+      "code": "007",
+      "folder": "DS-007",
+      "name": "Coastal Anchor",
+      "colour": "Tan / Camel Brown",
+      "sizes": [],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric diamond sole, ribbed V-strap with anchor emblem",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop featuring a finely embossed geometric diamond footbed for comfortable underfoot grip, paired with a wide ribbed V-strap accented with a classic anchor emblem for a relaxed, coastal-inspired look.",
+      "series": "",
+      "images": [
+        "catalogue/DS-007/1.png",
+        "catalogue/DS-007/2.png",
+        "catalogue/DS-007/3.png"
+      ]
+    },
+    {
+      "code": "008-K",
+      "folder": "DS-008-K",
+      "name": "Sand Bloom",
+      "colour": "Beige / Light Tan (with Brown Strap)",
+      "sizes": [
+        "k"
+      ],
+      "sizeText": "Kids 1, 3, 6, 8, 10, 11, 12, 13",
+      "pattern": "Embossed floral sole, criss-cross textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for kids featuring a deeply embossed floral footbed for gentle underfoot grip, paired with a durable, criss-cross patterned brown V-strap for a secure and comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-008-K/1.png",
+        "catalogue/DS-008-K/2.png",
+        "catalogue/DS-008-K/3.png",
+        "catalogue/DS-008-K/4.png"
+      ]
+    },
+    {
+      "code": "009",
+      "folder": "DS-009",
+      "name": "Midnight Grip",
+      "colour": "Black",
+      "sizes": [],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed micro-grid / dot-textured sole, chevron/braid-patterned V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop featuring a finely embossed micro-grid footbed for reliable anti-slip grip and comfort, paired with a bold chevron-textured V-strap for a sleek, secure fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-009/001.png",
+        "catalogue/DS-009/002.png",
+        "catalogue/DS-009/003.png"
+      ]
+    },
+    {
+      "code": "010",
+      "folder": "DS-010",
+      "name": "Meadow Bloom",
+      "colour": "Sage Green (with Glossy Olive Green Strap)",
+      "sizes": [
+        "w"
+      ],
+      "sizeText": "UK 5, 6, 7, 8",
+      "pattern": "Embossed floral and butterfly sole, smooth glossy V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for ladies featuring a delicately embossed floral and butterfly footbed for gentle underfoot grip, paired with a sleek, glossy olive green V-strap for a fresh, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-010/1.png",
+        "catalogue/DS-010/2.png",
+        "catalogue/DS-010/3.png",
+        "catalogue/DS-010/4.png",
+        "catalogue/DS-010/5.png"
+      ]
+    },
+    {
+      "code": "011",
+      "folder": "DS-011",
+      "name": "Merlot Bloom",
+      "colour": "Wine / Merlot",
+      "sizes": [
+        "k"
+      ],
+      "sizeText": "Kids 1, 3, 6, 8, 10, 11, 12, 13",
+      "pattern": "Embossed floral sole, criss-cross textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for kids featuring a deeply embossed floral footbed for gentle underfoot grip, paired with a durable, criss-cross patterned wine V-strap for a secure and comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-011/1.png",
+        "catalogue/DS-011/2.png",
+        "catalogue/DS-011/3.png",
+        "catalogue/DS-011/4.png"
+      ]
+    },
+    {
+      "code": "012",
+      "folder": "DS-012",
+      "name": "Navy Weave",
+      "colour": "Navy Blue",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed basketweave / checkered sole, micro-textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed basketweave checkered footbed for comfortable underfoot grip, paired with a sturdy micro-textured navy blue V-strap for a sleek, secure fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-012/1.png",
+        "catalogue/DS-012/2.png",
+        "catalogue/DS-012/3.png"
+      ]
+    },
+    {
+      "code": "013",
+      "folder": "DS-013",
+      "name": "Olive Weave",
+      "colour": "Olive Green",
+      "sizes": [
+        "w"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed basketweave sole, finely ribbed V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for ladies featuring an embossed basketweave footbed for comfortable underfoot grip, paired with a sleek, finely ribbed olive green V-strap for a secure fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-013/1.png",
+        "catalogue/DS-013/2.png",
+        "catalogue/DS-013/4.png"
+      ]
+    },
+    {
+      "code": "015",
+      "folder": "DS-015",
+      "name": "Olive Hex",
+      "colour": "Olive Green / Grey / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Raised white hexagonal pods with ribbed grey and olive grooves, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed grooves for reliable underfoot grip, paired with a sturdy woven-texture olive green V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-015/1.png",
+        "catalogue/DS-015/2.png",
+        "catalogue/DS-015/3.png"
+      ]
+    },
+    {
+      "code": "016",
+      "folder": "DS-016",
+      "name": "Maroon Hex",
+      "colour": "Maroon / Grey / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Raised white hexagonal pods with ribbed grey and maroon grooves, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed maroon and grey grooves for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-016/1.png",
+        "catalogue/DS-016/2.png",
+        "catalogue/DS-016/3.png",
+        "catalogue/DS-016/4.png",
+        "catalogue/DS-016/5.png"
+      ]
+    },
+    {
+      "code": "017",
+      "folder": "DS-017",
+      "name": "Olive Chevron",
+      "colour": "Dark Green / Grey / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric chevron and striped sole with hexagon heel detail, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed with a hexagonal heel design for reliable underfoot grip, paired with a sturdy woven-texture dark green V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-017/1.jpg",
+        "catalogue/DS-017/2.png",
+        "catalogue/DS-017/3.png",
+        "catalogue/DS-017/4.png"
+      ]
+    },
+    {
+      "code": "018",
+      "folder": "DS-018",
+      "name": "Maroon Chevron",
+      "colour": "Maroon / Grey / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-018/1.png",
+        "catalogue/DS-018/2.png",
+        "catalogue/DS-018/3.png",
+        "catalogue/DS-018/4.png"
+      ]
+    },
+    {
+      "code": "019",
+      "folder": "DS-019",
+      "name": "Maroon Prism",
+      "colour": "Maroon / Off-White / Grey",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric prism and triangle grid sole with diagonal white and grey stripe accents, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed accented with bold diagonal white and grey stripes for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-019/1.png",
+        "catalogue/DS-019/2.png",
+        "catalogue/DS-019/3.png"
+      ]
+    },
+    {
+      "code": "020",
+      "folder": "DS-020",
+      "name": "Olive Prism",
+      "colour": "Olive Green / Red / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric prism and triangle grid sole with diagonal red and white stripe accents, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed accented with bold diagonal red and white stripes for reliable underfoot grip, paired with a sturdy woven-texture olive green V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-020/1.png",
+        "catalogue/DS-020/2.png"
+      ]
+    },
+    {
+      "code": "021",
+      "folder": "DS-021",
+      "name": "Blue Blossom",
+      "colour": "Sky Blue / Navy Blue / White (with Royal Blue Strap)",
+      "sizes": [
+        "w"
+      ],
+      "sizeText": "UK 5, 6, 7, 8",
+      "pattern": "Embossed sunflower/floral and curved stripe sole with pebble-textured edges, ribbed V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for women featuring a bright blue embossed footbed with white-and-navy floral motifs and pebble-textured edges for gentle underfoot grip, paired with a sturdy ribbed royal blue V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-021/1.png",
+        "catalogue/DS-021/2.png",
+        "catalogue/DS-021/Screenshot%202026-12-17%20133036.png"
+      ]
+    },
+    {
+      "code": "022",
+      "folder": "DS-022",
+      "name": "Urban Edge",
+      "colour": "Black / Red / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric prism and triangle grid sole with diagonal red and white stripe accents, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric black footbed accented with sharp red and white diagonal stripes and a matching red sidewall detail for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-022/1.png",
+        "catalogue/DS-022/2.png",
+        "catalogue/DS-022/3.png"
+      ]
+    },
+    {
+      "code": "023",
+      "folder": "DS-023",
+      "name": "Hexa Pulse",
+      "colour": "Black / Grey / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Raised white hexagonal pods with ribbed grey and black grooves, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed black and grey grooves for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-023/1.png",
+        "catalogue/DS-023/2.png",
+        "catalogue/DS-023/3.png",
+        "catalogue/DS-023/4.png"
+      ]
+    },
+    {
+      "code": "024",
+      "folder": "DS-024",
+      "name": "Aqua Velocity",
+      "colour": "Royal Blue / Sky Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in royal blue, aqua, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-024/1.png",
+        "catalogue/DS-024/2.png",
+        "catalogue/DS-024/3.png",
+        "catalogue/DS-024/4.png"
+      ]
+    },
+    {
+      "code": "025",
+      "folder": "DS-025",
+      "name": "Teal Prism",
+      "colour": "Teal Green / Royal Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric prism and triangle grid sole with diagonal white and royal blue stripe accents, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed in teal green accented with bold diagonal white and royal blue stripes for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-025/1.png",
+        "catalogue/DS-025/2.png"
+      ]
+    },
+    {
+      "code": "026",
+      "folder": "DS-026",
+      "name": "Crimson Velocity",
+      "colour": "Red / Navy Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in red, navy blue, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured red V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-026/1.png",
+        "catalogue/DS-026/2.png",
+        "catalogue/DS-026/3.png"
+      ]
+    },
+    {
+      "code": "027",
+      "folder": "DS-027",
+      "name": "Blue Hexa",
+      "colour": "Royal Blue / Sky Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Raised white hexagonal pods with ribbed royal blue and sky blue grooves, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed royal blue and sky blue grooves for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-027/1.png",
+        "catalogue/DS-027/2.png",
+        "catalogue/DS-027/3.png"
+      ]
+    },
+    {
+      "code": "028",
+      "folder": "DS-028",
+      "name": "Black Strike",
+      "colour": "Black / Sky Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Embossed geometric chevron and striped sole with hexagon heel detail, woven-texture V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in black, sky blue, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-028/1.png",
+        "catalogue/DS-028/2.png",
+        "catalogue/DS-028/3.png"
+      ]
+    },
+    {
+      "code": "029",
+      "folder": "DS-029",
+      "name": "Crimson Velocity",
+      "colour": "Red / Navy Blue / White",
+      "sizes": [
+        "m"
+      ],
+      "sizeText": "UK 6, 7, 8, 9",
+      "pattern": "Raised white hexagonal pods with ribbed red and navy blue grooves, textured V-strap",
+      "material": "EVA",
+      "care": "Washable and quick-drying; wipe clean with a damp cloth",
+      "description": "Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed red and navy blue grooves for reliable underfoot grip, paired with a sturdy textured red V-strap for a secure, comfortable fit.",
+      "series": "",
+      "images": [
+        "catalogue/DS-029/1.png",
+        "catalogue/DS-029/2.png",
+        "catalogue/DS-029/3.png"
+      ]
+    }
+  ],
+  "home": [
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "collection": [
+    "022",
+    "023",
+    "024",
+    "025",
+    "026",
+    "027",
+    "028",
+    "029",
+    "015",
+    "016",
+    "017",
+    "018",
+    "005",
+    "006",
+    "007",
+    "008-K",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013"
+  ]
+}

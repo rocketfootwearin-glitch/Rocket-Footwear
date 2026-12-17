@@ -1,0 +1,23 @@
+# COLLECTION page, in this order. New designs first.
+DS-022
+DS-023
+DS-024
+DS-025
+DS-026
+DS-027
+DS-028
+DS-029
+DS-015
+DS-016
+DS-017
+DS-018
+# older designs
+DS-005
+DS-006
+DS-007
+DS-008-K
+DS-009
+DS-010
+DS-011
+DS-012
+DS-013

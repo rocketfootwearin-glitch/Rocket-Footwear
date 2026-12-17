@@ -1,0 +1,74 @@
+/* Shop by range: three panels, the open one grows */
+.rs{--ease:cubic-bezier(.7,0,.2,1)}
+.rs-panels{display:flex;gap:14px;height:580px}
+.rs-p{position:relative;flex:1 1 0;min-width:0;border-radius:22px;overflow:hidden;isolation:isolate;background:var(--navy);box-shadow:0 18px 40px -24px rgba(11,42,91,.55);transition:flex-grow .8s var(--ease),box-shadow .4s}
+.rs-p.on{flex-grow:4.2;box-shadow:0 30px 60px -26px rgba(11,42,91,.75)}
+
+/* photos */
+.rs-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(160deg,#1B4DB1,#0B2A5B)}
+.rs-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .9s ease,filter .5s ease}
+.rs-bg img.cur{opacity:1}
+.rs-p:not(.on) .rs-bg img{filter:saturate(.75) brightness(.8)}
+.rs-p:not(.on):hover .rs-bg img{filter:saturate(1) brightness(.95)}
+.rs-p.on .rs-bg img.cur{animation:rsZoom 9s ease-out both}
+@keyframes rsZoom{from{transform:scale(1.04)}to{transform:scale(1.15)}}
+.rs-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(6,25,61,.94) 0%,rgba(6,25,61,.6) 38%,rgba(6,25,61,.06) 72%),linear-gradient(90deg,rgba(6,25,61,.4),transparent 60%)}
+
+/* clickable strip (the whole closed panel) */
+.rs-tab{position:absolute;inset:0;z-index:3;width:100%;height:100%;cursor:pointer}
+.rs-p.on .rs-tab{pointer-events:none}
+
+/* number and sideways name */
+.rs-num{position:absolute;top:22px;left:24px;z-index:2;font-size:2.4rem;font-weight:700;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.85);transition:top .6s var(--ease),transform .6s var(--ease)}
+.rs-vert{position:absolute;left:50%;bottom:26px;z-index:2;display:flex;align-items:center;gap:12px;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);color:#fff;font-size:1.35rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:opacity .35s ease}
+.rs-vert em{font-style:normal;font-size:.9rem;letter-spacing:.05em;padding:6px 0;opacity:.8}
+.rs-p.on .rs-vert{opacity:0;pointer-events:none}
+
+/* open panel content */
+.rs-body{position:absolute;left:32px;bottom:32px;z-index:4;width:min(500px,calc(100% - 64px));color:#fff;opacity:0;visibility:hidden;transform:translateY(18px);transition:opacity .35s ease,transform .5s var(--ease),visibility 0s .35s}
+.rs-p.on .rs-body{opacity:1;visibility:visible;transform:none;transition:opacity .5s ease .35s,transform .7s var(--ease) .3s,visibility 0s}
+.rs-count{display:inline-flex;align-items:baseline;gap:8px;margin:0;padding:5px 14px;border-radius:99px;background:var(--red);font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.rs-count b{font-size:1.05rem;letter-spacing:0}
+.rs-title{margin:14px 0 4px;color:#fff;font-size:clamp(2.3rem,4.6vw,3.7rem);line-height:1.02;letter-spacing:-.01em}
+.rs-note{margin:0 0 16px;color:rgba(255,255,255,.88)}
+.rs-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px}
+.rs-chip{display:grid;place-items:center;min-width:36px;height:36px;padding:0 10px;border:1.5px solid rgba(255,255,255,.75);border-radius:99px;background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);font-style:normal;font-size:.82rem;font-weight:600}
+.rs-dot{width:20px;height:20px;border:2px solid #fff;border-radius:50%;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.rs-more{font-size:.8rem;font-weight:600;opacity:.85}
+.rs-p.on .rs-chip,.rs-p.on .rs-dot{animation:rsPop .55s var(--ease) both;animation-delay:calc(.5s + var(--i) * 45ms)}
+@keyframes rsPop{from{opacity:0;transform:translateY(10px) scale(.7)}to{opacity:1;transform:none}}
+.rs-thumbs{display:flex;gap:10px;margin:2px 0 18px}
+.rs-th{width:62px;height:62px;overflow:hidden;border:2px solid transparent;border-radius:12px;opacity:.75;transition:transform .3s,opacity .3s,border-color .3s}
+.rs-th img{width:100%;height:100%;object-fit:cover}
+.rs-th.cur{border-color:#fff;opacity:1;transform:translateY(-3px)}
+.rs-th:hover{opacity:1;transform:translateY(-3px)}
+
+/* time bar for the open panel */
+.rs-bar{position:absolute;left:0;bottom:0;z-index:5;width:0;height:4px;background:var(--red);animation:rsBar 7s linear forwards}
+@keyframes rsBar{to{width:100%}}
+
+.rs-hint{margin-top:16px;color:var(--muted);font-size:.9rem}
+
+/* tablets and phones: panels stack, the open one grows downward */
+@media (max-width:900px){
+  .rs-panels{flex-direction:column;height:auto;gap:12px}
+  .rs-p{flex:none;height:92px;transition:height .8s var(--ease),box-shadow .4s}
+  .rs-p.on{height:610px}
+  .rs-p:not(.on) .rs-shade{background:linear-gradient(90deg,rgba(6,25,61,.88),rgba(6,25,61,.35))}
+  .rs-num{top:50%;transform:translateY(-50%);font-size:1.8rem}
+  .rs-p.on .rs-num{top:20px;transform:none}
+  .rs-vert{left:86px;bottom:auto;top:50%;writing-mode:horizontal-tb;transform:translateY(-50%);font-size:1.25rem}
+  .rs-vert em{padding:0 0 0 4px}
+  .rs-body{left:22px;right:22px;bottom:24px;width:auto}
+}
+@media (max-width:520px){
+  .rs-p.on{height:560px}
+  .rs-thumbs{display:none}
+  .rs-title{font-size:2.3rem}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .rs-p,.rs-body,.rs-bg img,.rs-num{transition:none!important}
+  .rs-p.on .rs-bg img.cur,.rs-p.on .rs-chip,.rs-p.on .rs-dot{animation:none!important}
+  .rs-bar{display:none}
+}

@@ -1,0 +1,624 @@
+﻿== DS-005
+1.png, 2.jpg, 3.png, 4.png, info.txt
+Name: Coral Bloom
+
+Colour: Coral Red / Terracotta
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Deeply embossed floral sole, textured V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide textured V-strap with a smooth center bridge
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop featuring a richly embossed floral footbed for gentle underfoot grip and a sturdy, textured V-strap for a secure, comfortable fit.
+
+== DS-006
+1.png, 2.png, info.txt
+Name: Forest Ridge
+
+Colour: Olive Green / Moss Green
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed geometric wave sole, woven-texture V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide woven-pattern V-strap with a stitched-look X-detail center
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop featuring a deeply embossed, textured geometric footbed for enhanced grip and comfort, paired with a durable woven-texture V-strap for a secure fit.
+
+== DS-007
+1.png, 2.png, 3.png, info.txt
+Name: Coastal Anchor
+
+Colour: Tan / Camel Brown
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed geometric diamond sole, ribbed V-strap with anchor emblem
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide ribbed V-strap with a smooth center bridge and embossed anchor logo
+
+Ideal For: Everyday casual wear, beach/poolside, indoor & outdoor use
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop featuring a finely embossed geometric diamond footbed for comfortable underfoot grip, paired with a wide ribbed V-strap accented with a classic anchor emblem for a relaxed, coastal-inspired look.
+
+== DS-008-K
+1.png, 2.png, 3.png, 4.png, info.txt
+Name: Sand Bloom
+
+Colour: Beige / Light Tan (with Brown Strap)
+
+For: Kids
+
+Sizes: Kids 1, 3, 6, 8, 10, 11, 12, 13
+
+Pattern: Embossed floral sole, criss-cross textured V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide textured V-strap with a criss-cross border and center braid detail
+
+Ideal For: Everyday casual wear, indoor & outdoor play, home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for kids featuring a deeply embossed floral footbed for gentle underfoot grip, paired with a durable, criss-cross patterned brown V-strap for a secure and comfortable fit.
+
+== DS-009
+001.png, 002.png, 003.png, info.txt
+Name: Midnight Grip
+
+Colour: Black
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed micro-grid / dot-textured sole, chevron/braid-patterned V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide chevron-embossed V-strap with a smooth center bridge
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop featuring a finely embossed micro-grid footbed for reliable anti-slip grip and comfort, paired with a bold chevron-textured V-strap for a sleek, secure fit.
+
+== DS-010
+1.png, 2.png, 3.png, 4.png, 5.png, info.txt
+Name: Meadow Bloom
+
+Colour: Sage Green (with Glossy Olive Green Strap)
+
+For: Ladies
+
+Sizes: UK 5, 6, 7, 8
+
+Pattern: Embossed floral and butterfly sole, smooth glossy V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Slim, smooth glossy V-strap
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for ladies featuring a delicately embossed floral and butterfly footbed for gentle underfoot grip, paired with a sleek, glossy olive green V-strap for a fresh, comfortable fit.
+
+== DS-011
+1.png, 2.png, 3.png, 4.png, info.txt
+Name: Merlot Bloom
+
+Colour: Wine / Merlot
+
+For: Kids
+
+Sizes: Kids 1, 3, 6, 8, 10, 11, 12, 13
+
+Pattern: Embossed floral sole, criss-cross textured V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide textured V-strap with a criss-cross border and center braid detail
+
+Ideal For: Everyday casual wear, indoor & outdoor play, home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for kids featuring a deeply embossed floral footbed for gentle underfoot grip, paired with a durable, criss-cross patterned wine V-strap for a secure and comfortable fit.
+
+== DS-012
+1.png, 2.png, 3.png, info.txt
+Name: Navy Weave
+
+Colour: Navy Blue
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed basketweave / checkered sole, micro-textured V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide textured V-strap with a smooth center bridge
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for men featuring an embossed basketweave checkered footbed for comfortable underfoot grip, paired with a sturdy micro-textured navy blue V-strap for a sleek, secure fit.
+
+== DS-013
+1.png, 2.png, 3.jfif, 4.png, info.txt
+Name: Olive Weave
+
+Colour: Olive Green
+
+For: Ladies
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed basketweave sole, finely ribbed V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide finely ribbed V-strap with a smooth center bridge
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for ladies featuring an embossed basketweave footbed for comfortable underfoot grip, paired with a sleek, finely ribbed olive green V-strap for a secure fit.
+
+== DS-015
+1.png, 2.png, 3.png, info.txt
+Name: Olive Hex
+
+Colour: Olive Green / Grey / White
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Raised white hexagonal pods with ribbed grey and olive grooves, woven-texture V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide woven-texture V-strap with a stitched-look X-detail center
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed grooves for reliable underfoot grip, paired with a sturdy woven-texture olive green V-strap for a secure, comfortable fit.
+
+== DS-016
+1.png, 2.png, 3.png, 4.png, 5.png, info.txt
+**Name:** Maroon Hex
+
+**Colour:** Maroon / Grey / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Raised white hexagonal pods with ribbed grey and maroon grooves, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed maroon and grey grooves for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.
+
+== DS-017
+1.jpg, 2.png, 3.png, 4.png, info.txt
+**Name:** Olive Chevron
+
+**Colour:** Dark Green / Grey / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric chevron and striped sole with hexagon heel detail, woven-texture V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide woven-texture V-strap with a stitched-look X-detail center
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed with a hexagonal heel design for reliable underfoot grip, paired with a sturdy woven-texture dark green V-strap for a secure, comfortable fit.
+
+== DS-018
+1.png, 2.png, 3.png, 4.png, info.txt
+**Name:** Maroon Chevron
+
+**Colour:** Maroon / Grey / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.
+
+== DS-019
+1.png, 2.png, 3.png, info.txt
+Name: Maroon Prism
+
+Colour: Maroon / Off-White / Grey
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed geometric prism and triangle grid sole with diagonal white and grey stripe accents, textured V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide textured V-strap with a smooth octagonal center bridge
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed accented with bold diagonal white and grey stripes for reliable underfoot grip, paired with a sturdy textured maroon V-strap for a secure, comfortable fit.
+
+== DS-020
+1.png, 2.png, info.txt
+**Name:** Olive Prism
+
+**Colour:** Olive Green / Red / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric prism and triangle grid sole with diagonal red and white stripe accents, woven-texture V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide woven-texture V-strap with a stitched-look X-detail center
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed accented with bold diagonal red and white stripes for reliable underfoot grip, paired with a sturdy woven-texture olive green V-strap for a secure, comfortable fit.
+
+== DS-021
+1.png, 2.png, info.txt, Screenshot 2026-12-17 133036.png
+**Name:** Blue Blossom
+
+**Colour:** Sky Blue / Navy Blue / White (with Royal Blue Strap)
+
+**For:** Women's
+
+**Sizes:** UK 5, 6, 7, 8
+
+**Pattern:** Embossed sunflower/floral and curved stripe sole with pebble-textured edges, ribbed V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide finely ribbed V-strap with a smooth rectangular center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for women featuring a bright blue embossed footbed with white-and-navy floral motifs and pebble-textured edges for gentle underfoot grip, paired with a sturdy ribbed royal blue V-strap for a secure, comfortable fit.
+
+== DS-022
+1.png, 2.png, 3.png, info.txt
+Name: Urban Edge
+
+Colour: Black / Red / White
+
+For: Men's
+
+Sizes: UK 6, 7, 8, 9
+
+Pattern: Embossed geometric prism and triangle grid sole with diagonal red and white stripe accents, woven-texture V-strap
+
+Material: EVA
+
+Series: Embossed
+
+Style: Flip-Flop / Thong Slipper
+
+Strap Type: Wide woven-texture V-strap with a stitched-look X-detail center
+
+Ideal For: Everyday casual wear, indoor & outdoor use, bathroom/home
+
+Care Instructions: Washable and quick-drying; wipe clean with a damp cloth
+
+Description: Soft, lightweight everyday flip-flop for men featuring an embossed geometric black footbed accented with sharp red and white diagonal stripes and a matching red sidewall detail for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.
+
+== DS-023
+1.png, 2.png, 3.png, 4.png, info.txt
+**Name:**Hexa Pulse
+
+**Colour:** Black / Grey / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Raised white hexagonal pods with ribbed grey and black grooves, woven-texture V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide woven-texture V-strap with a stitched-look X-detail center
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed black and grey grooves for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.
+
+== DS-024
+1.png, 2.png, 3.png, 4.png, info.txt
+**Name:** Aqua Velocity
+
+**Colour:** Royal Blue / Sky Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in royal blue, aqua, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.
+
+== DS-025
+1.png, 2.png, info.txt
+**Name:** Teal Prism
+
+**Colour:** Teal Green / Royal Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric prism and triangle grid sole with diagonal white and royal blue stripe accents, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric prism footbed in teal green accented with bold diagonal white and royal blue stripes for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.
+
+== DS-026
+1.png, 2.png, 3.png, info.txt
+**Name:** Crimson Velocity
+
+**Colour:** Red / Navy Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric chevron and striped sole with hexagon heel detail, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in red, navy blue, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy textured red V-strap for a secure, comfortable fit.
+
+== DS-027
+1.png, 2.png, 3.png, info.txt
+**Name:** Blue Hexa
+
+**Colour:** Royal Blue / Sky Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Raised white hexagonal pods with ribbed royal blue and sky blue grooves, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed royal blue and sky blue grooves for reliable underfoot grip, paired with a sturdy textured royal blue V-strap for a secure, comfortable fit.
+
+== DS-028
+1.png, 2.png, 3.png, info.txt
+**Name:** Black Strike
+
+**Colour:** Black / Sky Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Embossed geometric chevron and striped sole with hexagon heel detail, woven-texture V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide woven-texture V-strap with a stitched-look X-detail center
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring an embossed geometric chevron and striped footbed in black, sky blue, and white with a hexagonal heel design for reliable underfoot grip, paired with a sturdy woven-texture black V-strap for a secure, comfortable fit.
+
+== DS-029
+1.png, 2.png, 3.png, info.txt
+**Name:** Crimson Velocity
+
+**Colour:** Red / Navy Blue / White
+
+**For:** Men's
+
+**Sizes:** UK 6, 7, 8, 9
+
+**Pattern:** Raised white hexagonal pods with ribbed red and navy blue grooves, textured V-strap
+
+**Material:** EVA
+
+**Series:** Embossed
+
+**Style:** Flip-Flop / Thong Slipper
+
+**Strap Type:** Wide textured V-strap with a smooth octagonal center bridge
+
+**Ideal For:** Everyday casual wear, indoor & outdoor use, bathroom/home
+
+**Care Instructions:** Washable and quick-drying; wipe clean with a damp cloth
+
+**Description:** Soft, lightweight everyday flip-flop for men featuring raised white hexagonal pods and ribbed red and navy blue grooves for reliable underfoot grip, paired with a sturdy textured red V-strap for a secure, comfortable fit.
+

@@ -13,7 +13,15 @@ if (existsSync(dir)) {
   process.exit(1);
 }
 mkdirSync(dir, { recursive: true });
-const info = { name: "Design name", colour: "Royal Blue", sizes: ["men", "women", "kids"], sole: "", strap: "", series: "" };
-writeFileSync(path.join(dir, "info.json"), JSON.stringify(info, null, 2) + "\n");
+const info = `Name: Design name
+Colour: Royal Blue
+For: Men, Women, Kids
+Sizes: Men 6 to 9, Women 5 to 8
+Pattern: Embossed floral sole, slim flat strap
+Material: EVA
+Series:
+Description: Write one or two lines about this slipper here.
+`;
+writeFileSync(path.join(dir, "info.txt"), info);
 console.log(`Created ${dir}`);
-console.log("Next: add 1.jpg to 5.jpg (1.jpg is the main photo) and edit info.json");
+console.log("Next: add 1.jpg to 5.jpg (1.jpg is the main photo), edit info.txt, and add the number to home.txt if it should show on the home page");

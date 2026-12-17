@@ -65,10 +65,30 @@ export default function ProductDialog({ product, onClose }) {
               {product.colour}
             </div>
             <dl>
-              <dt>Sizes</dt>
-              <dd>{lines(product.sizes.map((s) => SIZE_LABELS[s]))}</dd>
-              <dt>Design</dt>
-              <dd>{lines(product.design)}</dd>
+              {(product.sizeText || product.sizes.length > 0) && (
+                <>
+                  <dt>Sizes</dt>
+                  <dd>{product.sizeText || lines(product.sizes.map((s) => SIZE_LABELS[s]))}</dd>
+                </>
+              )}
+              {product.pattern && (
+                <>
+                  <dt>Pattern</dt>
+                  <dd>{product.pattern}</dd>
+                </>
+              )}
+              {product.material && (
+                <>
+                  <dt>Material</dt>
+                  <dd>{product.material}</dd>
+                </>
+              )}
+              {product.care && (
+                <>
+                  <dt>Care</dt>
+                  <dd>{product.care}</dd>
+                </>
+              )}
               {product.series && (
                 <>
                   <dt>Series</dt>
@@ -76,6 +96,9 @@ export default function ProductDialog({ product, onClose }) {
                 </>
               )}
             </dl>
+            {product.description && (
+              <p style={{ margin: "0 0 18px", fontSize: ".9rem", lineHeight: 1.65, color: "var(--muted)" }}>{product.description}</p>
+            )}
             <div className="row">
               <a
                 className="btn btn-red"

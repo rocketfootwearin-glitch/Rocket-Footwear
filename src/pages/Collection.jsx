@@ -6,10 +6,12 @@ import ProductDialog from "../components/ProductDialog.jsx";
 import usePageMeta from "../hooks/usePageMeta.js";
 import { COLOURS, FILTERS, PRODUCTS, SIZE_GUIDE } from "../data/products.js";
 
+const COLOUR_COUNT = new Set(PRODUCTS.map((p) => p.colour).filter(Boolean)).size;
+
 export default function Collection() {
   usePageMeta(
     "Collection | Rocket Footwear",
-    "Browse 20 slipper designs in 11 colours for ladies, gents and kids from Rocket Footwear."
+    `Browse ${PRODUCTS.length} slipper designs in ${COLOUR_COUNT} colours for ladies, gents and kids from Rocket Footwear.`
   );
 
   const [params, setParams] = useSearchParams();
@@ -32,7 +34,7 @@ export default function Collection() {
     <>
       <PageHead
         title="Collection"
-        text="20 slipper designs in 11 colours. Choose a design to see colours, sizes and details, and quote the model code when you enquire."
+        text={`${PRODUCTS.length} slipper designs in ${COLOUR_COUNT} colours. Choose a design to see colours, sizes and details, and quote the model code when you enquire.`}
       />
 
       <section className="sec">
