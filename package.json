@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "new": "node scripts/new-product.js"
+    "new": "node scripts/new-product.js",
+    "optimise": "node scripts/optimise-images.js"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -16,6 +17,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "sharp": "^0.35.6",
     "vite": "^5.4.11"
   }
 }
