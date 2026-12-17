@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { SITE, asset } from "../data/site.js";
 import Icon from "./Icons.jsx";
 import MailLink from "./MailLink.jsx";
+import "../styles/header.css";
 
 export const NAV_LINKS = [
   { to: "/", label: "Home", end: true },

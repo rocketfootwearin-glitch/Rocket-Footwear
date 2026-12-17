@@ -35,7 +35,7 @@ const GROUPS = RANGES.map((r) => {
     ...r,
     list,
     slides,
-    colours: [...new Set(list.map((p) => p.colour).filter(Boolean))],
+    colours: [...new Set(list.map((p) => p.colour).filter((c) => c && COLOURS[c]))],
     sizes: SIZE_GUIDE.find((g) => g.label === r.sizeKey)?.sizes || [],
   };
 });
@@ -176,7 +176,7 @@ export default function RangeShowcase({ onOpen }) {
                 {shownColours.length > 0 && (
                   <div className="rs-row rs-dots" aria-label="Colours">
                     {shownColours.map((c, k) => (
-                      <i key={c} className="rs-dot" title={c} style={{ "--i": k, background: COLOURS[c] || "#fff" }} />
+                      <i key={c} className="rs-dot" title={c} style={{ "--i": k, background: COLOURS[c] }} />
                     ))}
                     {moreColours > 0 && <span className="rs-more">+{moreColours}</span>}
                   </div>

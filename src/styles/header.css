@@ -1,0 +1,29 @@
+/* Bigger logo and a roomier header on every screen size */
+.site-head .nav .wrap{height:92px;gap:36px}
+.site-head .logo{display:flex;align-items:center;flex:none}
+.site-head .logo img{height:76px;width:auto}
+.site-head .links a{padding:10px 18px;font-size:1rem}
+.site-head .links a[aria-current="page"]::after{left:18px;right:18px}
+.site-head .nav-cta{padding:13px 26px;font-size:1rem}
+
+@media (max-width:1100px){
+  .site-head .nav .wrap{height:84px;gap:20px}
+  .site-head .logo img{height:68px}
+  .site-head .links a{padding:10px 12px;font-size:.95rem}
+}
+@media (max-width:900px){
+  .site-head .nav .wrap{height:80px}
+  .site-head .logo img{height:64px}
+  .site-head .links a{padding:14px 0;font-size:1rem}
+}
+@media (max-width:520px){
+  .site-head .nav .wrap{height:72px}
+  .site-head .logo img{height:56px}
+}
+
+/* the full-screen video block keeps its text clear of the taller header */
+body section.reel.reel--full{padding-top:150px}
+body section.reel.reel--full .reel-badge{top:146px}
+@media (max-width:700px){
+  body section.reel.reel--full{padding-top:120px}
+}
