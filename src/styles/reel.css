@@ -61,15 +61,20 @@ section.reel.reel--full .rbg-col img {
   margin-bottom: 14px;
 }
 
-/* overlay: strong on the left for the text, light on the right so the video stays clear.
+/* overlay: a soft dark fade on the left so the text is readable, almost nothing on the right so the video stays bright and clear.
    Lower the numbers to show more video, raise them for easier reading. */
 section.reel.reel--full .rbg-shade {
   position: absolute;
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(90deg, rgba(6, 25, 61, 0.9) 0%, rgba(6, 25, 61, 0.62) 34%, rgba(6, 25, 61, 0.14) 66%, rgba(6, 25, 61, 0) 100%),
-    linear-gradient(0deg, rgba(6, 25, 61, 0.5), transparent 30%);
+    linear-gradient(90deg, rgba(6, 20, 50, 0.72) 0%, rgba(6, 20, 50, 0.4) 32%, rgba(6, 20, 50, 0.06) 58%, rgba(6, 20, 50, 0) 100%),
+    linear-gradient(0deg, rgba(6, 20, 50, 0.3), transparent 22%);
+}
+
+/* soft shadow keeps the white text readable over the brighter video */
+section.reel.reel--full .reel-text {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
 
 section.reel.reel--full .reel-stars {
@@ -220,7 +225,7 @@ section.reel.reel--full .reel-ctl:hover {
     padding: 90px 0 80px;
   }
   section.reel.reel--full .rbg-shade {
-    background: linear-gradient(180deg, rgba(6, 25, 61, 0.72), rgba(6, 25, 61, 0.5) 45%, rgba(6, 25, 61, 0.78));
+    background: linear-gradient(180deg, rgba(6, 20, 50, 0.6), rgba(6, 20, 50, 0.38) 45%, rgba(6, 20, 50, 0.66));
   }
   section.reel.reel--full h2 {
     font-size: 1.9rem;
